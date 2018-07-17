@@ -1,4 +1,20 @@
 
+Some links
+
+https://github.com/predixdesignsystem/px-tooltip/blob/master/sass/px-tooltip.scss
+https://www.predix-ui.com/#/css/visual/px-forms-design
+https://polaris.shopify.com/design/spacing#navigation
+https://github.com/material-components/material-components-web
+https://github.com/material-components/material-components-web/blob/master/packages/mdc-theme/_mixins.scss
+https://sass-lang.com/documentation/file.SASS_REFERENCE.html#each-multi-assign
+http://www.carbondesignsystem.com/components/checkbox/code
+
+
+
+
+
+
+
 # Design system and builder:
 
 
