@@ -1,12 +1,19 @@
 
 # Design system and builder:
 
-- [ ]  https://www.predix-ui.com/#/elements/px-tooltip
+
+- [ ] https://www.predix-ui.com/#/elements/px-tooltip
+
+
+
+# Component Code structure
+
+- [ ] https://github.com/Shopify/polaris
 
 
 # Design guide lines
 
-- [ ]  https://polaris.shopify.com/design/colors
+- [ ] https://polaris.shopify.com/design/colors
 
 - [ ]  Style Interaction https://polaris.shopify.com/design/interaction-states#section-styles
 
